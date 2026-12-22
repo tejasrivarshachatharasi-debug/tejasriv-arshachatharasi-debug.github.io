@@ -4,190 +4,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Teja Sri Varsha | Personal Portfolio</title>
-
+    <title>Teja Sri Varsha | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- Navigation -->
     <header>
         <nav class="navbar">
+            <a href="#home" class="logo">Teja's Portfolio.</a>
 
-            <h2 class="logo">Teja's Portfolio.</h2>
-
-            <ul class="nav-links" id="navLinks">
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-
-            <button class="menu-btn" id="menuBtn"
-                aria-label="Toggle navigation">☰</button>
-
         </nav>
     </header>
 
-
     <!-- Home Section -->
-       <section id="home" class="home">      <div class="home-container">          <div class="home-content">              <p class="welcome">WELCOME TO MY PORTFOLIO</p>              <h1>Hello, I'm <span>Teja Sri Varsha</span></h1>              <h2>Data Science Student</h2>              <p>                 I am passionate about technology, programming,                 Artificial Intelligence, Machine Learning and                 building creative solutions.             </p>              <a href="#projects" class="btn">                 Explore My Work             </a>          </div>          <div class="profile-container">             <img src="profile.jpeg"                  alt="Teja Sri Varsha"                  class="profile-photo">         </div>      </div>  </section>      <div class="home-container">          <div class="home-content">              <p class="welcome">WELCOME TO MY PORTFOLIO</p>              <h1>Hello, I'm <span>Teja Sri Varsha</span></h1>              <h2>Data Science Student</h2>              <p>                 I am passionate about technology, programming,                 Artificial Intelligence, Machine Learning and                 building creative solutions.             </p>              <a href="#projects" class="btn">                 Explore My Work             </a>          </div>          <div class="profile-container">             <img src="profile.jpeg"                  alt="Teja Sri Varsha"                  class="profile-photo">         </div>      </div>  </section>      <div class="home-container">          <div class="home-content">              <p class="welcome">WELCOME TO MY PORTFOLIO</p>              <h1>Hello, I'm <span>Teja Sri Varsha</span></h1>              <h2>Data Science Student</h2>              <p>                 I am passionate about technology, programming,                 Artificial Intelligence, Machine Learning and                 building creative solutions.             </p>              <a href="#projects" class="btn">                 Explore My Work             </a>          </div>          <div class="profile-container">             <img src="profile.jpeg"                  alt="Teja Sri Varsha"                  class="profile-photo">         </div>      </div>  </section>
+    <section id="home" class="home">
+        <div class="home-container">
 
-        <div class="home-content">
+            <div class="home-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hello, I'm <span>Teja Sri Varsha</span></h1>
 
-            <h1>
-                Hello, I'm <span>Teja Sri Varsha</span>
-            </h1>
+                <h2>Data Science Student</h2>
 
-            <h2>Data Science Student</h2>
+                <p class="intro">
+                    I am passionate about technology, programming,
+                    Artificial Intelligence, Machine Learning and
+                    building creative solutions.
+                </p>
 
-            <p>
-                I am passionate about technology, programming,
-                Artificial Intelligence, Machine Learning and
-                building creative solutions.
-            </p>
+                <a href="#projects" class="btn">Explore My Work</a>
+            </div>
 
-            <a href="#projects" class="btn">
-                Explore My Work
-            </a>
+            <div class="profile-container">
+                <img src="profile.jpeg"
+                     alt="Teja Sri Varsha"
+                     class="profile-photo">
+            </div>
 
         </div>
-
     </section>
 
-
     <!-- About Section -->
-    <section id="about" class="section">
-
-        <h2>About Me</h2>
+    <section id="about" class="section about">
+        <h2 class="section-title">About Me</h2>
 
         <p>
             Hello! I am Teja Sri Varsha, a final-year Data Science
             student at Amrita Vishwa Vidyapeetham.
 
-            I am interested in Artificial Intelligence,
-            Machine Learning, Data Analytics and Web Development.
+            I am interested in Artificial Intelligence, Machine
+            Learning, Data Analytics and Web Development.
 
             I enjoy learning new technologies, solving problems
             and developing innovative real-world applications.
         </p>
-
     </section>
-
 
     <!-- Skills Section -->
-    <section id="skills" class="section">
-
-        <h2>My Skills</h2>
+    <section id="skills" class="section skills">
+        <h2 class="section-title">My Skills</h2>
 
         <div class="skills-container">
-
-            <div class="skill">Python</div>
-            <div class="skill">SQL</div>
-            <div class="skill">Machine Learning</div>
-            <div class="skill">Deep Learning</div>
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Data Analysis</div>
-            <div class="skill">Data Visualization</div>
-            <div class="skill">PyTorch</div>
-
+            <div class="skill-card">Python</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">Machine Learning</div>
+            <div class="skill-card">Deep Learning</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Data Analysis</div>
+            <div class="skill-card">Data Visualization</div>
+            <div class="skill-card">PyTorch</div>
         </div>
-
     </section>
 
-
     <!-- Projects Section -->
-    <section id="projects" class="section">
-
-        <h2>My Projects</h2>
+    <section id="projects" class="section projects">
+        <h2 class="section-title">My Projects</h2>
 
         <div class="projects-container">
 
             <div class="project-card">
-
                 <h3>Student Management System</h3>
-
                 <p>
                     A web application designed to manage student
                     information, authentication and student records.
                 </p>
-
+                <span class="project-tag">Web Development</span>
             </div>
 
-
             <div class="project-card">
-
                 <h3>Smart Perishable Inventory AI</h3>
-
                 <p>
                     An intelligent inventory management system
                     using forecasting, optimization and data analytics.
                 </p>
-
+                <span class="project-tag">Artificial Intelligence</span>
             </div>
 
-
             <div class="project-card">
-
                 <h3>Hospital Readmission Prediction</h3>
-
                 <p>
                     A machine learning research project exploring
-                    hospital readmission prediction using
-                    Electronic Health Records and Graph Neural Networks.
+                    hospital readmission prediction using Electronic
+                    Health Records and Graph Neural Networks.
                 </p>
-
+                <span class="project-tag">Machine Learning</span>
             </div>
 
         </div>
-
     </section>
 
-
     <!-- Contact Section -->
-    <section id="contact" class="section">
-
-        <h2>Contact Me</h2>
+    <section id="contact" class="section contact">
+        <h2 class="section-title">Contact Me</h2>
 
         <p>
             Thank you for visiting my portfolio.
             Feel free to connect with me!
         </p>
 
-        <a href="mailto:tejasrivarshachatharasi@gmail.com" class="btn">
+        <a href="mailto:your-email@example.com" class="btn">
             Send Email
         </a>
 
         <p class="github-link">
             GitHub:
-            <a href="https://github.com/tejasriv arshachatharasi-debug"
-               target="_blank">
-                Visit My GitHub
-            </a>
+            <a href="https://github.com/tejasrivars h achatharasi-debug"
+               target="_blank">Visit My GitHub</a>
         </p>
-
     </section>
-
 
     <!-- Footer -->
     <footer>
-
-        <p>
-            © <span id="year"></span>
-            Teja Sri Varsha. All Rights Reserved.
-        </p>
-
+        <p>© 2026 Teja Sri Varsha. All Rights Reserved.</p>
     </footer>
-
-
-    <script src="script.js"></script>
 
 </body>
 </html>
