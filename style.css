@@ -240,3 +240,59 @@ footer {
         padding: 55px 7%;
     }
 }
+
+/* HOME PROFILE LAYOUT */
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.home-content {
+    flex: 1;
+    text-align: left;
+}
+
+.profile-container {
+    flex: 0 0 300px;
+}
+
+.profile-photo {
+    width: 300px;
+    height: 360px;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 150px;
+    border: 7px solid white;
+    box-shadow: 0 8px 30px rgba(118, 84, 200, 0.3);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .home-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home-content {
+        text-align: center;
+    }
+
+    .profile-container {
+        flex: none;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 270px;
+    }
+}
+
