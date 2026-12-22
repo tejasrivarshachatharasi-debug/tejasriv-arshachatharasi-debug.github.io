@@ -1,5 +1,5 @@
 
-// Mobile Navigation Menu
+// Mobile Navigation
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
@@ -8,7 +8,7 @@ menuBtn.addEventListener("click", function() {
     navLinks.classList.toggle("active");
 });
 
-// Close menu after clicking a link
+// Close navigation after selecting a section
 
 const links = document.querySelectorAll(".nav-links a");
 
@@ -18,7 +18,7 @@ links.forEach(function(link) {
     });
 });
 
-// Automatically display current year
+// Automatic footer year
 
 const year = document.getElementById("year");
 
